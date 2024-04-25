@@ -1,0 +1,1 @@
+This page provides a repository for documenting discussions, decisions, and action items from meetings within the project or team. It serves as a centralized location for team members to reference important information discussed during meetings, aiding in transparency, accountability, and continuity of work.
