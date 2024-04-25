@@ -1,4 +1,4 @@
-<img align="left" src="https://github.com/DigitalProductInnovationAndDevelopment/Anti-Pattern-Analysis/assets/58306766/dfb0b129-83c0-42fd-852b-778c87da46b8" alt="image" width=15% height=15%/>
+<img align="left" src="https://github.com/DigitalProductInnovationAndDevelopment/Anti-Pattern-Analysis/assets/58306766/dfb0b129-83c0-42fd-852b-778c87da46b8" alt="image" width=15% height=20%/>
 Welcome to the Anti-Pattern-Analysis wiki!
 <br>
 <br>
