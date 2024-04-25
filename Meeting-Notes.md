@@ -1,7 +1,9 @@
 This page provides a repository for documenting discussions, decisions, and action items from meetings within the project or team. It serves as a centralized location for team members to reference important information discussed during meetings, aiding in transparency, accountability, and continuity of work.
 
-## Week 22.05‐28.05
+## Week 22.04‐28.04
 
 * Discussed where/how to start and created initial epics ( Can be found in [Home](https://github.com/DigitalProductInnovationAndDevelopment/Anti-Pattern-Analysis/wiki) page).
-* Everyone will research the project, tech stack, and possible methods until next meeting.
+* Everyone will research the project, tech stack, and possible methods until the next meeting.
 * A meeting was planned for 29.05 to gather research results before the biweekly meeting with the tutor.
+
+## Week 29.04‐05.05
