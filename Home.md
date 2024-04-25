@@ -1,4 +1,4 @@
-<img align="left" src="https://github.com/DigitalProductInnovationAndDevelopment/Anti-Pattern-Analysis/assets/58306766/dfb0b129-83c0-42fd-852b-778c87da46b8" alt="image" width=10% height=10%/>
+<img align="left" src="https://github.com/DigitalProductInnovationAndDevelopment/Anti-Pattern-Analysis/assets/58306766/dfb0b129-83c0-42fd-852b-778c87da46b8" alt="image" width=15% height=15%/>
 Welcome to the Anti-Pattern-Analysis wiki!
 
 Anti-pattern detection is an important aspect of software development to identify and mitigate common design or implementation mistakes that can lead to problems. The home page serves as the entry point to the documentation repository, offering an overview of the project, its objectives, and navigation to various sections. It gives users a quick orientation and access to essential resources and information.
