@@ -7,3 +7,10 @@ This page provides a repository for documenting discussions, decisions, and acti
 * A meeting was planned for 29.05 to gather research results before the biweekly meeting with the tutor.
 
 ## Week 29.04‐05.05
+
+* Discussed two possible libraries: Eclipse and AspectJ
+
+* Team members will investigate two libraries and get familiar with them
+
+* Project repo will be downloaded to the local of each member and try to run it.
+
