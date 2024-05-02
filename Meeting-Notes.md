@@ -14,6 +14,6 @@ This page provides a repository for documenting discussions, decisions, and acti
 
 Second Meeting:
 * Example solutions were discussed and general usage is "go through the whole methods and create/find relationships and look for loops."
-* Libary comparison will be prepared between [Eclipse AST](https://www.vogella.com/tutorials/EclipseJDT/article.html) and [JavaParser](https://javaparser.org/)
+* Libary comparison will be prepared between [Eclipse AST](https://www.vogella.com/tutorials/EclipseJDT/article.html) and [JavaParser](https://javaparser.org/).
 * A meeting was planned for 09.05 at 11:00 to prepare the general solution architecture diagram.
 
