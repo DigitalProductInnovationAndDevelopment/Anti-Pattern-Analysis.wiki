@@ -12,6 +12,7 @@ This page provides a repository for documenting discussions, decisions, and acti
 * Team members will investigate two libraries and get familiar with them.
 * Project repo will be downloaded to the local of each member and will try to run it.
 
+
 * Example solutions were discussed and general usage is "go through the whole methods and create/find relationships and look for loops."
 * Libary comparison will be prepared between [Eclipse AST](https://www.vogella.com/tutorials/EclipseJDT/article.html) and [JavaParser](https://javaparser.org/)
 * A meeting was planned for 09.05 at 11:00 to prepare the general solution architecture diagram.
