@@ -20,5 +20,6 @@ Second Meeting:
 ## Week 20.05‐16.05
 * Each member presented his/her implementation on JavaParser and Eclipse Dom.
 * General structure of the algorithm is discussed and created.
+* neo4j graph is discussed and went through the examples.
 * Call chain detection algorithm that starts from desired method and recursively find its parent is given as a next week task.
 
