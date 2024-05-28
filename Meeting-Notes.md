@@ -16,8 +16,7 @@ Second Meeting:
 * Example solutions were discussed and general usage is "go through the whole methods and create/find relationships and look for loops."
 * Libary comparison will be prepared between [Eclipse AST](https://www.vogella.com/tutorials/EclipseJDT/article.html) and [JavaParser](https://javaparser.org/).
 * A meeting was planned for 09.05 at 11:00 to prepare the general solution architecture diagram.
-## Week 13.05‐19.05
-* Presentation for client is reviewed and discussed.
+
 ## Week 20.05‐16.05
 * Each member presented his/her implementation on JavaParser and Eclipse Dom.
 * General structure of the algorithm is discussed and created.
