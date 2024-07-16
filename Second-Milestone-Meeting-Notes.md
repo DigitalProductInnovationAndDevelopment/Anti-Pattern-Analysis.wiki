@@ -9,6 +9,7 @@ Prioritized
 Can be designed as a seperate window in IDE
 
 ### Dynamic Analysis
+Comparison will be done with dynamic results as a verification
 ### Reduce Complexity of Time and Space
 Bigger repositories with more antipatterns can be tried from open sources
 
